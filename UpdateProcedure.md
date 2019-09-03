@@ -14,7 +14,7 @@
    以上过程由[脚本](https://gist.github.com/zhsj/a0bec1569da626f3f0862a27b60f9173)控制。
 
 1. [docsbuild-scripts](https://github.com/python/docsbuild-scripts)
-   脚本会拉取 $version 分支中的内容，并进行编译，输出 HTML 和其他格式，并更新到官网上。
+   脚本会拉取 $version 分支中的内容，并进行编译，输出 HTML 和其他格式，最后更新到官网上。
 
    官网的 HTML 文件每 3 小时更新一次，由 [cronjob](https://github.com/python/psf-salt/blob/master/salt/docs/init.sls)
    控制。
