@@ -8,6 +8,6 @@
 * ``` :term:`example (1]` ``` 内容可以翻译，要先复制源文本区到翻译区因为无法手工输入起跳转作用的 ```(1]```
 
 ## 修正编译错误
-* [中文翻译项目提交记录](https://github.com/python/python-docs-zh-cn/commits/3.7-staging) 提交没有错误会显示绿勾，如有错误会显示红叉
+* [中文翻译项目提交记录](https://github.com/python/python-docs-zh-cn/commits/) 提交没有错误会显示绿勾，如有错误会显示红叉
 * 查看显示绿勾的最新提交中的修改部分就能了解哪些写法会导致错误
 * 点击红叉再点击 Details 其中的红色文本将列出错误所在位置，比如错误位置为 `sample.rst:123`，则在 Transifex 的搜索栏中使用 `occurrence:'sample.rst:123'` 这个条件就能找到对应的翻译条目
