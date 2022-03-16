@@ -6,7 +6,7 @@
    并推送到 $version 分支。
 
    更新时，会尝试
-   [编译](https://github.com/python/python-docs-zh-cn/blob/master/.github/actions/update/entrypoint.sh)
+   [编译](https://github.com/python/python-docs-zh-cn/blob/master/.github/scripts/build.sh)
    翻译的内容。只有编译时没有报错，才会推送翻译到 Git 仓库中。
 
    目前更新频率为每小时一次。
